@@ -1,0 +1,11 @@
+{
+  "name": "resumecraft",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "resumecraft": "./src/cli.js" },
+  "scripts": {
+    "lint": "echo lint placeholder",
+    "test": "node tests/smoke.js"
+  }
+}

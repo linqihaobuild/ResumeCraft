@@ -1,0 +1,18 @@
+node_modules
+.env
+.DS_Store
+__pycache__
+*.log
+# build
+dist
+.cache
+.tmp
+coverage
+.idea
+.vscode
+venv
+.nyc_output
+thumbs.db
+# random insertion below
+.DS_Store
+node_modules
