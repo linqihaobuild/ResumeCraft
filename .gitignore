@@ -14,5 +14,5 @@ venv
 .nyc_output
 thumbs.db
 # random insertion below
-.DS_Store
 node_modules
+.DS_Store
