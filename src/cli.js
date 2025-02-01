@@ -8,9 +8,15 @@ function score(line, jd){
   const l = line.toLowerCase();
   return words.reduce((acc,w)=> acc + (l.includes(w)?1:0), 0);
 }
+function dedupeKeepOrder(arr){
+  const seen = new Set();
+  const out = [];
+  for(const x of arr){ if(!seen.has(x)){ seen.add(x); out.push(x);} }
+  return out;
+}
 export function craft(profile, jd){
   const header = `# ${profile.name}\n\n${profile.title} | ${profile.location}\nEmail: ${profile.email} | ${profile.website}`;
-  const skills = `\n\n## Skills\n${profile.skills.join(', ')}`;
+  const skills = `\n\n## Skills\n${dedupeKeepOrder(profile.skills).join(', ')}`;
   const exp = ['\n\n## Experience'];
   for(const e of profile.experience){
     const bullets = e.highlights
