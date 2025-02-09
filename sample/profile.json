@@ -1,0 +1,21 @@
+{
+  "name": "Taylor Smith",
+  "title": "Full-Stack Developer",
+  "location": "Berlin, DE",
+  "email": "taylor@example.com",
+  "website": "taylors.dev",
+  "skills": ["TypeScript", "Node", "React", "SQL", "Node"],
+  "experience": [
+    {
+      "role": "Senior Developer",
+      "company": "Foobar GmbH",
+      "years": "2021-2024",
+      "highlights": [
+        "Led migration to TypeScript",
+        "Designed REST APIs",
+        "Cut cold-start by 35%",
+        "Improved test coverage"
+      ]
+    }
+  ]
+}

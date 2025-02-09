@@ -1,0 +1,3 @@
+We need a full-stack developer. Strong TypeScript and React experience.
+You will design REST APIs, work with SQL, and improve performance.
+Nice to have: testing culture and DevOps basics.
