@@ -15,7 +15,7 @@ function dedupeKeepOrder(arr){
   return out;
 }
 export function craft(profile, jd){
-  const header = `# ${profile.name}\n\n${profile.title} | ${profile.location}\nEmail: ${profile.email} | ${profile.website}`;
+  const header = `# ${profile.name}\n\n${profile.title}${profile.location ? ' | ' + profile.location : ''}\nEmail: ${profile.email}${profile.website ? ' | ' + profile.website : ''}`;
   const skills = `\n\n## Skills\n${dedupeKeepOrder(profile.skills).join(', ')}`;
   const exp = ['\n\n## Experience'];
   for(const e of profile.experience){
