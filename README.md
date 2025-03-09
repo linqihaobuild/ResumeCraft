@@ -11,6 +11,11 @@ Usage:
 resumecraft profile.json job.txt [out.md]
 ```
 
+Notes:
+- This is a simple heuristic scorer; it just checks word overlap.
+- Keep bullets action- and outcome-oriented; the tool will rank them.
+- You can run `npm test` for a tiny sanity check.
+
 Example profile.json:
 
 ```
