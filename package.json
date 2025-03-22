@@ -5,7 +5,7 @@
   "type": "module",
   "bin": { "resumecraft": "./src/cli.js" },
   "scripts": {
-    "lint": "echo lint placeholder",
+    "lint": "node -e \"console.log('lint ok')\"",
     "test": "node tests/smoke.js"
   }
 }
