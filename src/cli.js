@@ -18,7 +18,7 @@ export function craft(profile, jd){
   const header = `# ${profile.name}\n\n${profile.title}${profile.location ? ' | ' + profile.location : ''}\nEmail: ${profile.email}${profile.website ? ' | ' + profile.website : ''}`;
   const skills = `\n\n## Skills\n${dedupeKeepOrder(profile.skills).join(', ')}`;
   const exp = ['\n\n## Experience'];
-  for(const e of profile.experience){
+  for(const e of (profile.experience || [])){
     const bullets = e.highlights
       .map(h=>({ h, s: score(h, jd)}))
       .sort((a,b)=> b.s-a.s)
